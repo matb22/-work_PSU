@@ -1,0 +1,15 @@
+13 13
+mmmmmm mmmmmm
+m m mm    m m
+m   mmm  mm m
+m  mm m mmm 
+mm m  m m m m 
+mm          m
+mm   mm  m mm 
+m  mm  m  m m 
+m mmmm   mm m
+mm  mmmm m  m 
+m  mmmmm  m m
+m           m
+mmmmmmmmmmmmm
+6 6
